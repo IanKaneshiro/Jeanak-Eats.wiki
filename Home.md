@@ -2,7 +2,7 @@
 
 [Features](https://github.com/IanKaneshiro/Jeanak-Eats/wiki/Features)
 
-[User Stories ](https://github.com/Kourani/uberEats/wiki/User-Stories)
+[User Stories ](https://github.com/IanKaneshiro/Jeanak-Eats/wiki/User-Stories)
 
 [Wireframe](https://github.com/Kourani/uberEats/wiki/Wireframe)
 
