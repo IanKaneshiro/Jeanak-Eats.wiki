@@ -4,7 +4,7 @@
 
 [User Stories ](https://github.com/IanKaneshiro/Jeanak-Eats/wiki/User-Stories)
 
-[Wireframe](https://github.com/Kourani/uberEats/wiki/Wireframe)
+[Wireframe](https://github.com/IanKaneshiro/Jeanak-Eats/wiki/Wireframe)
 
 Site Link: [Jeanak_Eats](https://jeanak-eats.onrender.com)
 
