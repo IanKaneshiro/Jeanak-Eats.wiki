@@ -1,6 +1,6 @@
 ## Welcome to Jeanak Eats!
 
-[Features](https://github.com/Kourani/uberEats/wiki/Features)
+[Features](https://github.com/IanKaneshiro/Jeanak-Eats/wiki/Features)
 
 [User Stories ](https://github.com/Kourani/uberEats/wiki/User-Stories)
 
