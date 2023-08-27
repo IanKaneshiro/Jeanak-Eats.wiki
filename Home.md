@@ -6,7 +6,7 @@
 
 [Wireframe](https://github.com/Kourani/uberEats/wiki/Wireframe)
 
-Site Link: [Eats](https://jeanak-eats.onrender.com)
+Site Link: [Jeanak_Eats](https://jeanak-eats.onrender.com)
 
 ![Untitled (3)](https://github.com/Kourani/Eats/assets/98863169/d43f348e-c0f1-4efd-907c-ed7ba0fd0f66)
 
