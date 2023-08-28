@@ -35,7 +35,7 @@ information.
   * Body:
     ```json
     {
-      "email": "john.smith@gmail.com",
+      "credential": "john.smith@gmail.com",
       "password": "password"
     }
     ```
@@ -53,7 +53,7 @@ information.
         "lastName": "Smith",
         "email": "john.smith@gmail.com",
         "address": "555 Disney Lane",
-        "phoneNumber": 555 555-5555,
+        "phoneNumber": "555 555-5555",
         "city": "San Francisco",
         "state": "California",
         "country": "United States of America",
@@ -70,8 +70,8 @@ information.
     ```json
     {
       "errors": [
-           "email : Email provided not found.",
-          "password : No such user exists."
+           "credential: Invalid credentials",
+          "password : Password was incorrect"
       ]
     }
     ```
