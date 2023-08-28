@@ -669,9 +669,9 @@ Create and return a new review for a Restaurant specified by id.
     }
     ```
 
-### Update Review for a Restaurant based on the Restaurant's id
+### Update Review for a Restaurant based on the Reviews id
 
-Update and return a review for a Restaurant specified by id.
+Update and return a review for a Restaurant specified by Review id.
 
 * Require Authentication: true
 * Request
