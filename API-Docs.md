@@ -749,6 +749,18 @@ Delete an existing review.
     }
     ```
 
+* Error response: Review must belong to current user
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Review must belong to current user",
+    }
+    ```
+
 ## MenuItems
 
 ### Get all MenuItems for a Restaurant by restaurantId
