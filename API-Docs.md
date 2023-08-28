@@ -915,6 +915,18 @@ Returns the details of a menuItem specified by its id.
     }
     ```
 
+* Error response: Cannot add menu items to restaurant you do not own
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Cannot add menu items to restaurant you do not own"
+    }
+    ```
+
 ### Update a MenuItem by menuItemId
 
 * Request
@@ -970,6 +982,18 @@ Returns the details of a menuItem specified by its id.
       ]
     }
 
+* Error response: Cannot edit items you did not create
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Cannot edit items you did not create"
+    }
+    ```
+
 ### Delete a MenuItem by menuItemId
 
 * Require Authentication: true
@@ -1000,5 +1024,16 @@ Returns the details of a menuItem specified by its id.
     ```json
     {
      "message": "Menu Item couldn't be found"
+    }
+    ```
+* Error response: Cannot delete items you did not create
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Cannot delete items you did not create"
     }
     ```
