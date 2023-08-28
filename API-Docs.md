@@ -85,7 +85,7 @@ information.
     ```json
      {
        "errors": [
-          "email : This field is required.",
+          "credential: This field is required.",
           "password : This field is required."
        ]
      }
