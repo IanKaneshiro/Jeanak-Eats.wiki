@@ -147,13 +147,14 @@ user's information.
     ```json
     {
       "errors": [
-         "email : Email address is already in use."
+         "email : Email address is already in use.",
+         "phone_number : Phone number already in use."
       ]
     }
     ```
 
 * Error response: Body validation errors
-  * Status Code: 401
+  * Status Code: 400
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -161,10 +162,10 @@ user's information.
     ```json
     {
       "errors": [
-        "firstName": "This field is required",
-        "lastName": "This field is required",
+        "first_name": "This field is required",
+        "last_name": "This field is required",
         "email": "This field is required",
-        "phoneNumber": "This field is required",
+        "phone_number": "This field is required",
         "password": "This field is required"
       ]
     }
