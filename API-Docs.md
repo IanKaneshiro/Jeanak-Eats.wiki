@@ -701,6 +701,19 @@ Update and return a review for a Restaurant specified by Review id.
     }
     ```
 
+
+* Error response: User can only update reviews they created
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "You can only update reviews you created",
+    }
+    ```
+
 ### Delete a Review
 
 Delete an existing review.
