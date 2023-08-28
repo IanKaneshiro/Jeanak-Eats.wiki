@@ -21,26 +21,6 @@ All endpoints that require a current user to be logged in.
     }
     ```
 
-### All endpoints that require proper authorization
-
-All endpoints that require authentication and the current user does not have the
-correct role(s) or permission(s).
-
-* Request: endpoints that require proper authorization
-* Error Response: Require proper authorization
-  * Status Code: 403
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "errors": [
-         "Forbidden"
-        ]
-    }
-    ```
-
 ### Log In a User
 
 Logs in a current user with valid credentials and returns the current user's
