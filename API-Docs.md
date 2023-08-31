@@ -331,7 +331,7 @@ Creates and returns a new restaurant.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /api/restaurants
+  * URL: /api/restaurants/create
   * Headers:
     * Content-Type: application/json
   * Body:
