@@ -427,6 +427,7 @@ Updates and returns an existing restaurant.
           "opensAt": "6:00am",
           "closesAt": "10:00pm",
           "imageUrl": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg"
+          "avgRating": 5
     }
     ```
 
