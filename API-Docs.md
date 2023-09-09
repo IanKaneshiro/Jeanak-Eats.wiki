@@ -15,10 +15,8 @@ All endpoints that require a current user to be logged in.
 
     ```json
     {
-    "errors": [
-        "Unauthorized"
-      ]
-    }
+    "errors": "Unauthorized"
+     }
     ```
 
 ### Log In a User
@@ -68,12 +66,12 @@ information.
   * Body:
 
     ```json
-    {
-      "errors": [
-           "credential: Invalid credentials",
-          "password : Password was incorrect"
-      ]
-    }
+   {
+     "errors": {
+         "credential": "Invalid credentials",
+         "password": "Invalid password"
+     }
+   }
     ```
 
 * Error response: Body validation errors
@@ -84,10 +82,10 @@ information.
 
     ```json
      {
-       "errors": [
+       "errors": {
           "credential: This field is required.",
           "password : This field is required."
-       ]
+       }
      }
     ```
 
@@ -146,10 +144,10 @@ user's information.
 
     ```json
     {
-      "errors": [
-         "email : Email address is already in use.",
-         "phone_number : Phone number already in use."
-      ]
+      "errors": {
+         "email" : "Email address is already in use.",
+         "phone_number" : "Phone number already in use."
+      }
     }
     ```
 
@@ -161,13 +159,13 @@ user's information.
 
     ```json
     {
-      "errors": [
+      "errors": {
         "first_name": "This field is required",
         "last_name": "This field is required",
         "email": "This field is required",
         "phone_number": "This field is required",
         "password": "This field is required"
-      ]
+      }
     }
     ```
 
@@ -386,7 +384,7 @@ Creates and returns a new restaurant.
 
     ```json
     {
-      "errors": [
+      "errors": {
         "name": "This field is required",
         "address": "This field is required",
         "city": "This field is required",
@@ -396,7 +394,7 @@ Creates and returns a new restaurant.
         "opensAt": "This field is required", 
         "closesAt": "This field is required",
         "priceRange": "This field is required"
-      ]
+      }
     }
     ```
 
@@ -464,7 +462,7 @@ Updates and returns an existing restaurant.
 
     ```json
      {
-      "errors": [
+      "errors": {
         "name": "This field is required",
         "address": "This field is required",
         "city": "This field is required",
@@ -474,7 +472,7 @@ Updates and returns an existing restaurant.
         "opensAt": "This field is required", 
         "closesAt": "This field is required",
         "priceRange": "This field is required"
-      ]
+      }
     }
     ```
 
@@ -620,10 +618,10 @@ Create and return a new review for a Restaurant specified by id.
 
     ```json
     {
-      "errors": [
-        "Review: This field is required",
-        "Rating: This field is required",
-      ]
+      "errors": {
+        "Review": "This field is required",
+        "Rating": "This field is required",
+      }
     }
     ```
 
@@ -895,12 +893,12 @@ Returns the details of a menuItem specified by its id.
 
     ```json
     {
-      "errors": [
-        "name: This field is required",
-        "description: This field is required",
-        "price: This field is required",
-        "category: This field is required",
-      ]
+      "errors": {
+        "name": "This field is required",
+        "description": "This field is required",
+        "price": "This field is required",
+        "category": "This field is required",
+      }
     }
     ```
 
@@ -975,12 +973,12 @@ Returns the details of a menuItem specified by its id.
 
     ```json
     {
-      "errors": [
-        "name: This field is required",
-        "description: This field is required",
-        "price: This field is required",
-        "category: This field is required",
-      ]
+      "errors": {
+        "name": "This field is required",
+        "description": "This field is required",
+        "price": "This field is required",
+        "category": "This field is required",
+      }
     }
 
 * Error response: Cannot edit items you did not create
