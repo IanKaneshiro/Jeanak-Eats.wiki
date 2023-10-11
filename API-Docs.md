@@ -56,6 +56,7 @@ information.
         "phoneNumber": "555 555-5555",
         "city": "San Francisco",
         "state": "California",
+        "imageUrl": "https://images.pexels.com/photos/918327/pexels-photo-918327.jpeg",
         "country": "United States of America",
       }
     
@@ -106,14 +107,15 @@ user's information.
 
     ```json
     {
-      "firstName": "John",
-      "lastName": "Smith",
+      "first_name": "John",
+      "last_name": "Smith",
       "email": "john.smith@gmail.com",
       "address": "555 Disney Lane",  
       "city": "San Francisco",
       "state": "California",
+      "image_url": "https://images.pexels.com/photos/918327/pexels-photo-918327.jpeg",
       "country": "United States of America",
-      "phoneNumber": 555 555-5555,
+      "phone_number": 5535555555,
       "password": "password"
     }
     ```
@@ -125,17 +127,18 @@ user's information.
   * Body:
 
     ```json
-      {
-        "id": 1,
-        "firstName": "John",
-        "lastName": "Smith",
-        "email": "john.smith@gmail.com",
-        "address": "555 Disney Lane",  
-        "phoneNumber": 555 555-5555,
-        "city": "San Francisco",
-        "state": "California",
-        "country": "United States of America",
-      }
+    {
+      "address": "555 Disney Lane",
+      "city": "San Francisco",
+      "country": "United States of America",
+      "email": "john.smith@gmail.com",
+      "firstName": "John",
+      "id": 9,
+      "imageUrl": "https://images.pexels.com/photos/918327/pexels-photo-918327.jpeg",
+      "lastName": "Smith",
+      "phoneNumber": "5535555555",
+      "state": "California"
+     }
     ```
 
 * Error response: User already exists with the specified email
