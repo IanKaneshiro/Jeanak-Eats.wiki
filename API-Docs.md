@@ -551,23 +551,21 @@ Returns all the reviews that belong to a restaurant specified by id.
   * Body:
 
     ```json
-    {
-      "Reviews": [
-         {
-          "id": 1,
-          "userId": 1,
-          "restaurantId": 1,
-          "review": "The best fries around!",
-          "rating": 5,
-          "createdAt" 2021-11-19,
-          "User": {
-            "id": 1,
-            "firstName": "John",
-            "lastName": "Smith",
+     {
+       "User": {
+           "firstName": "Bobbie",
+            "id": 3,
+            "imageUrl": "https://images.pexels.com/photos/918327/pexels-photo-918327.jpeg",
+            "lastName": "Testing"
           },
-        }
-      ]
-    }
+         "createdAt": "Sun, 10 Sep 2023 17:49:06 GMT",
+         "id": 1,
+         "rating": 5,
+         "restaurantId": 1,
+         "review": "These fries are so good",
+         "updatedAt": "Sun, 10 Sep 2023 17:49:06 GMT",
+         "userId": 3
+      },
     ```
 
 * Error response: Couldn't find a Restaurant with the specified id
