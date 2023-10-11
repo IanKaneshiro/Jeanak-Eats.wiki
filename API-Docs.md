@@ -305,10 +305,10 @@ Returns the details of a restaurant specified by its id.
         },
         {
             "category": "Burgers",
-            "description": "Sink your teeth into our iconic Big Mac, featuring two all-beef patties, special sauce, lettuce",
+            "description": "Sink your teeth into our iconic Big Mac, featuring two all-beef patties",
             "dietary": null,
             "id": 2,
-            "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_0005_BigMac_832x472:1-4-product-tile-desktop",
+            "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_0005_BigMac_832x472",
             "name": "Big Mac",
             "price": 4.99,
             "restaurantId": 1
