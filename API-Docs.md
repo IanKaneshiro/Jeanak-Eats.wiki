@@ -276,43 +276,46 @@ Returns the details of a restaurant specified by its id.
 
     ```json
      {
-      "id": 1,
-      "ownerId": 1,
-      "name": "McDonald's",
       "address": "609 Market St",
+      "avgRating": 3.5,
       "city": "San Francisco",
-      "state": "California",
-      "country": "United States of America",
-      "description": "Home of the golden arches, McDonald's serves burgers, fries, fun, and more!",
-      "cuisine": "fast-food, American" 
-      "dietary": "Vegetarian",
+      "closesAt": "19:00",
+      "country": "USA",
+      "cuisine": "American",
+      "description": "Home of the golden arches!",
+      "dietary": "",
+      "id": 1,
+      "imageUrl": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg",
+      "name": "McDonald's",
+      "numRatings": 2,
+      "opensAt": "06:00",
+      "ownerId": 1,
       "priceRange": "$",
-      "opensAt": "6:00am",
-      "closesAt": "10:00pm",
-      "imageUrl": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg"
-      "avgRating": 5,
-      "numRatings": 10,
+      "state": "CA"
       "MenuItems": [
-        {
-          "id": 1,
-          "restuarantId": 1
-          "name": "Cheeseburger"
-          "description": "Cheeseburger is topped with a tangy pickle, chopped onions, ketchup, mustard, and a slice of melty American cheese."
-          "price": 3.20
-          "category": "Burger"
-          "dietary": ""
-          "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202006_0003_Cheeseburger_StraightBun_832x472:product-header-desktop?wid=830&hei=458&dpr=off"
+           {
+            "category": "Chicken and Fish Sandwiches",
+            "description": "Savor the satisfying crunch of our juicy chicken patty, topped with shredded lettuce and just the 
+             right amount of creamy mayonnaise, all served on a perfectly toasted bun.",
+            "dietary": "Vegan",
+            "id": 1,
+            "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_4314_McChicken_832x472:product-header-desktop? 
+             wid=830&hei=458&dpr=off",
+            "name": "McChicken",
+            "price": 3.5,
+            "restaurantId": 1
         },
         {
-          "id": 2,
-          "restuarantId": 1,
-          "name": "World Famous Fries",
-          "description": "These epic fries are crispy and golden on the outside and fluffy on the inside.",
-          "price": 4.10,
-          "category": "Sides",
-          "dietary": "",
-          "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202002_8932_MediumFries_832x472:product-header-desktop?wid=830&hei=458&dpr=off"
-        }
+            "category": "Burgers",
+            "description": "Sink your teeth into our iconic Big Mac, featuring two all-beef patties, special sauce, lettuce, 
+             cheese, pickles, onions, and a sesame seed bun.",
+            "dietary": null,
+            "id": 2,
+            "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_0005_BigMac_832x472:1-4-product-tile-desktop",
+            "name": "Big Mac",
+            "price": 4.99,
+            "restaurantId": 1
+        },
       ],
     }
     ```
