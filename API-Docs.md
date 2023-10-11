@@ -15,8 +15,10 @@ All endpoints that require a current user to be logged in.
 
     ```json
     {
-    "errors": "Unauthorized"
+    "errors": {
+        "unauthorized": "Unauthorized"
      }
+    }
     ```
 
 ### Log In a User
