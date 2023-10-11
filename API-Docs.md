@@ -67,14 +67,14 @@ information.
     * Content-Type: application/json
   * Body:
 
-    ```json
-   {
+   ```json
+    {
      "errors": {
          "credential": "Invalid credentials",
          "password": "Invalid password"
      }
-   }
-    ```
+    }
+   ```
 
 * Error response: Body validation errors
   * Status Code: 400
