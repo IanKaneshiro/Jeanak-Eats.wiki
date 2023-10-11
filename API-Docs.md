@@ -305,8 +305,7 @@ Returns the details of a restaurant specified by its id.
         },
         {
             "category": "Burgers",
-            "description": "Sink your teeth into our iconic Big Mac, featuring two all-beef patties, special sauce, lettuce, 
-             cheese, pickles, onions, and a sesame seed bun.",
+            "description": "Sink your teeth into our iconic Big Mac, featuring two all-beef patties, special sauce, lettuce",
             "dietary": null,
             "id": 2,
             "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201907_0005_BigMac_832x472:1-4-product-tile-desktop",
