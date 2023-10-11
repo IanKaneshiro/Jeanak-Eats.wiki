@@ -1,5 +1,4 @@
 # Landing Page
-- OPTIONAL - Could do the "Recent"/"Near You" sections or just skip to the restaurants.
 - Top of page - Navbar
 ![Screenshot 2023-08-20 133127](https://github.com/Kourani/uberEats/assets/98863169/40da4cc7-9b1b-4f53-a10d-7e7fbc50262b)
 
