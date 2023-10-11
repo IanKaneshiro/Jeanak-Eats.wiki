@@ -346,18 +346,18 @@ Creates and returns a new restaurant.
 
     ```json
     {
-      "name": "McDonald's",
-      "address": "609 Market St",
-      "city": "San Francisco",
-      "state": "California",
-      "country": "United States of America",
-      "description": "Home of the golden arches, McDonald's serves burgers, fries, fun, and more!",
-      "cuisine": "fast-food, American" 
-      "dietary": "Vegetarian",
-      "priceRange": "$",
-      "opensAt": "6:00am",
-      "closesAt": "10:00pm",
-      "imageUrl": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg"
+       "name": "McDonald's",
+       "address": "609 Market St",
+       "city": "San Francisco",
+       "state": "CA",
+       "country": "United States of America",
+       "description": "Home of the golden arches, McDonald's serves burgers, fries, fun, and more!",
+       "cuisine": "fast-food, American" ,
+       "dietary": "Vegetarian",
+       "price_range": "$",
+       "opens_at": "6:00am",
+       "closes_at": "10:00pm",
+       "image_url": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg"
     }
     ```
 
@@ -368,21 +368,21 @@ Creates and returns a new restaurant.
   * Body:
 
     ```json
-    {
-          "id": 1,
-          "ownerId": 1,
-          "address": "609 Market St",
-          "city": "San Francisco",
-          "state": "California",
-          "country": "United States of America",
-          "name": "McDonald's",
-          "description": "Home of the golden arches, McDonald's serves burgers, fries, fun, and more!",
-          "cuisine": "fast-food, American" 
-          "dietary": "Vegetarian",
-          "priceRange": "$",
-          "opensAt": "6:00am",
-          "closesAt": "10:00pm",
-          "imageUrl": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg"
+      {
+        "address": "609 Market St",
+        "city": "San Francisco",
+        "closesAt": "10:00pm",
+        "country": "United States of America",
+        "cuisine": "fast-food, American",
+        "description": "Home of the golden arches, McDonald's serves burgers, fries, fun, and more!",
+        "dietary": "Vegetarian",
+        "id": 14,
+        "imageUrl": null,
+        "name": "McDonald's",
+        "opensAt": "6:00am",
+        "ownerId": 1,
+        "priceRange": "$",
+        "state": "CA"
     }
     ```
 
