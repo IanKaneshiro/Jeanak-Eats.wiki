@@ -53,11 +53,11 @@ information.
         "lastName": "Smith",
         "email": "john.smith@gmail.com",
         "address": "555 Disney Lane",
-        "phoneNumber": "555 555-5555",
+        "phoneNumber": "5555555555",
         "city": "San Francisco",
-        "state": "California",
+        "state": "CA",
         "imageUrl": "https://images.pexels.com/photos/918327/pexels-photo-918327.jpeg",
-        "country": "United States of America",
+        "country": "USA",
       }
     
     ```
@@ -112,7 +112,7 @@ user's information.
       "email": "john.smith@gmail.com",
       "address": "555 Disney Lane",  
       "city": "San Francisco",
-      "state": "California",
+      "state": "CA",
       "image_url": "https://images.pexels.com/photos/918327/pexels-photo-918327.jpeg",
       "country": "United States of America",
       "phone_number": 5535555555,
@@ -137,7 +137,7 @@ user's information.
       "imageUrl": "https://images.pexels.com/photos/918327/pexels-photo-918327.jpeg",
       "lastName": "Smith",
       "phoneNumber": "5535555555",
-      "state": "California"
+      "state": "CA"
      }
     ```
 
@@ -196,21 +196,22 @@ Returns all the restaurants.
     {
       "Restaurants ": [
         {
-          "id": 1,
-          "ownerId": 1,
-          "name": "McDonald's",
-          "address": "609 Market St",
-          "city": "San Francisco",
-          "state": "California",
-          "country": "United States of America",
-          "description": "Home of the golden arches, McDonald's serves burgers, fries, fun, and more!",
-          "cuisine": "fast-food, American" 
-          "dietary": "Vegetarian",
-          "priceRange": "$",
-          "opensAt": "6:00am",
-          "closesAt": "10:00pm",
-          "imageUrl": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg"
-          "avgRating": 5 
+           "address": "609 Market St",
+            "avgRating": 3.5,
+            "city": "San Francisco",
+            "closesAt": "19:00",
+            "country": "USA",
+            "cuisine": "American",
+            "description": "Home of the golden arches!",
+            "dietary": "",
+            "id": 1,
+            "imageUrl": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg",
+            "name": "McDonald's",
+            "numRatings": 2,
+            "opensAt": "06:00",
+            "ownerId": 1,
+            "priceRange": "$",
+            "state": "CA"
         }
       ]
     }
@@ -236,21 +237,22 @@ Returns all the restaurants owned (created) by the current user.
     {
       "Restaurants": [
         {
-          "id": 1,
-          "ownerId": 1,
-          "name": "McDonald's",
           "address": "609 Market St",
+          "avgRating": 3.5,
           "city": "San Francisco",
-          "state": "California",
-          "country": "United States of America",
-          "description": "Home of the golden arches, McDonald's serves burgers, fries, fun, and more!",
-          "cuisine": "fast-food, American" 
-          "dietary": "Vegetarian",
+          "closesAt": "19:00",
+          "country": "USA",
+          "cuisine": "American",
+          "description": "Home of the golden arches!",
+          "dietary": "",
+          "id": 1,
+          "imageUrl": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg",
+          "name": "McDonald's",
+          "numRatings": 2,
+          "opensAt": "06:00",
+          "ownerId": 1,
           "priceRange": "$",
-          "opensAt": "6:00am",
-          "closesAt": "10:00pm",
-          "imageUrl": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg"
-          "avgRating": 5,
+          "state": "CA"
         }
       ]
     }
