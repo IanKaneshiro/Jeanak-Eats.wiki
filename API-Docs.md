@@ -295,12 +295,10 @@ Returns the details of a restaurant specified by its id.
       "MenuItems": [
            {
             "category": "Chicken and Fish Sandwiches",
-            "description": "Savor the satisfying crunch of our juicy chicken patty, topped with shredded lettuce and just the 
-             right amount of creamy mayonnaise, all served on a perfectly toasted bun.",
+            "description": "Savor the satisfying crunch of our juicy chicken patty, topped with shredded lettuce",
             "dietary": "Vegan",
             "id": 1,
-            "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_4314_McChicken_832x472:product-header-desktop? 
-             wid=830&hei=458&dpr=off",
+            "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_4314_McChicken_832x472",
             "name": "McChicken",
             "price": 3.5,
             "restaurantId": 1
