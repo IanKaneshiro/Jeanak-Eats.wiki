@@ -607,12 +607,13 @@ Create and return a new review for a Restaurant specified by id.
 
     ```json
     {
-      "id": 1,
-      "userId": 1,
-      "restaurantId": 1,
-      "review": "The McChicken I ordered really hit the spot",
+      "createdAt": "Tue, 10 Oct 2023 18:34:31 GMT",
+      "id": 27,
       "rating": 5,
-      "createdAt": 2021-11-11
+      "restaurantId": 10,
+      "review": "The McChicken I ordered really hit the spot",
+      "updatedAt": "Tue, 10 Oct 2023 18:34:31 GMT",
+      "userId": 1
     }
     ```
 
@@ -682,12 +683,13 @@ Update and return a review for a Restaurant specified by Review id.
 
     ```json
     {
-      "id": 1,
-      "userId": 1,
-      "restaurantId": 1,
-      "review": "The McChicken I ordered really hit the spot",
+      "createdAt": "Tue, 10 Oct 2023 18:34:31 GMT",
+      "id": 27,
       "rating": 5,
-      "createdAt": 2021-11-11
+      "restaurantId": 10,
+      "review": "The McChicken I ordered really hit the spot",
+      "updatedAt": "Tue, 10 Oct 2023 18:34:31 GMT",
+      "userId": 1
     }
     ```
 
