@@ -428,11 +428,10 @@ Updates and returns an existing restaurant.
           "description": "Home of the golden arches, McDonald's serves burgers, fries, fun, and more!",
           "cuisine": "fast-food, American" 
           "dietary": "Vegetarian",
-          "priceRange": "$",
-          "opensAt": "6:00am",
-          "closesAt": "10:00pm",
-          "imageUrl": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg"
-          "avgRating": 5
+          "price_range": "$",
+          "opens_at": "6:00am",
+          "closes_at": "10:00pm",
+          "image_url": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg"
     }
     ```
 
@@ -444,20 +443,22 @@ Updates and returns an existing restaurant.
 
     ```json
     {
-          "id": 1,
-          "ownerId": 1,
-          "name": "McDonald's",
-          "address": "609 Market St",
-          "city": "San Francisco",
-          "state": "California",
-          "country": "United States of America",
-          "description": "Home of the golden arches, McDonald's serves burgers, fries, fun, and more!",
-          "cuisine": "fast-food, American" 
-          "dietary": "Vegetarian",
-          "priceRange": "$",
-          "opensAt": "6:00am",
-          "closesAt": "10:00pm",
-          "imageUrl": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg"
+       "address": "609 Market St",
+       "avgRating": 3.5,
+       "city": "San Francisco",
+       "closesAt": "19:00",
+       "country": "USA",
+       "cuisine": "American",
+       "description": "Home of the golden arches!",
+       "dietary": "vegan",
+       "id": 1,
+       "imageUrl": "https://s.hdnux.com/photos/01/31/12/73/23375552/3/rawImage.jpg",
+       "name": "McDonald's",
+       "numRatings": 2,
+       "opensAt": "06:00",
+       "ownerId": 1,
+       "priceRange": "$",
+       "state": "CA"
     }
     ```
 
