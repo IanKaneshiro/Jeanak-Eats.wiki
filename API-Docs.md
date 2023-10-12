@@ -790,11 +790,13 @@ Delete an existing review.
           "id": 1,
           "restuarantId": 1,
           "name": "Cheeseburger",
-          "description": "Cheeseburger is topped with a tangy pickle, chopped onions, ketchup, mustard, and a slice of melty American cheese.",
+          "description": "Cheeseburger is topped with a tangy pickle, chopped onions, ketchup, mustard, and a slice of melty 
+           American cheese.",
           "price": 3.20,
           "category": "Burger",
           "dietary": "",
-          "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202006_0003_Cheeseburger_StraightBun_832x472:product-header-desktop?wid=830&hei=458&dpr=off"
+          "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202006_0003_Cheeseburger_StraightBun_832x472:product- 
+           header-desktop?wid=830&hei=458&dpr=off"
         },
         {
           "id": 2,
@@ -804,7 +806,8 @@ Delete an existing review.
           "price": 4.10,
           "category": "Sides",
           "dietary": "",
-          "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202002_8932_MediumFries_832x472:product-header-desktop?wid=830&hei=458&dpr=off"
+          "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_202002_8932_MediumFries_832x472:product-header-desktop? 
+           wid=830&hei=458&dpr=off"
         }
       ],
     ```
@@ -830,12 +833,14 @@ Returns the details of a menuItem specified by its id.
       "id": 1,
       "restaurantId": 1,
       "name": "McChicken",
-      "description": "Savor the satisfying crunch of our juicy chicken patty, topped with shredded lettuce and just the right amount of creamy 
+      "description": "Savor the satisfying crunch of our juicy chicken patty, topped with shredded lettuce and just the right 
+       amount of creamy 
        mayonnaise, all served on a perfectly toasted bun.",
       "price": 3.50,
       "category": "Chicken and Fish Sandwiches",
       "dietary": "",
-      "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_4314_McChicken_832x472:product-header-desktop?wid=830&hei=458&dpr=off"
+      "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_4314_McChicken_832x472:product-header-desktop? 
+       wid=830&hei=458&dpr=off"
     }
     ```
 
@@ -864,12 +869,14 @@ Returns the details of a menuItem specified by its id.
     ```json
     {
       "name": "McChicken",
-      "description": "Savor the satisfying crunch of our juicy chicken patty, topped with shredded lettuce and just the right amount of creamy 
+      "description": "Savor the satisfying crunch of our juicy chicken patty, topped with shredded lettuce and just the right 
+       amount of creamy 
        mayonnaise, all served on a perfectly toasted bun.",
       "price": 3.50,
       "category": "Chicken and Fish Sandwiches",
       "dietary": "",
-      "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_4314_McChicken_832x472:product-header-desktop?wid=830&hei=458&dpr=off"
+      "image_url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_4314_McChicken_832x472:product-header-desktop? 
+       wid=830&hei=458&dpr=off"
     }
     ```
 
@@ -884,12 +891,14 @@ Returns the details of a menuItem specified by its id.
       "id": 1,
       "restaurantId": 1,
       "name": "McChicken",
-      "description": "Savor the satisfying crunch of our juicy chicken patty, topped with shredded lettuce and just the right amount of creamy 
+      "description": "Savor the satisfying crunch of our juicy chicken patty, topped with shredded lettuce and just the right 
+       amount of creamy 
        mayonnaise, all served on a perfectly toasted bun.",
       "price": 3.50,
       "category": "Chicken and Fish Sandwiches",
       "dietary": "",
-      "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_4314_McChicken_832x472:product-header-desktop?wid=830&hei=458&dpr=off"
+      "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_4314_McChicken_832x472:product-header-desktop? 
+       wid=830&hei=458&dpr=off"
     }
     ```
 
@@ -944,12 +953,13 @@ Returns the details of a menuItem specified by its id.
     ```json
      {
       "name": "McChicken",
-      "description": "Savor the satisfying crunch of our juicy chicken patty, topped with shredded lettuce and just the right amount of creamy 
-       mayonnaise, all served on a perfectly toasted bun.",
+      "description": "Savor the satisfying crunch of our juicy chicken patty, topped with shredded lettuce and just the right 
+       amount of creamy 
+       mayonnaise, all served on a perfectly toasted bun."
       "price": 3.50,
       "category": "Chicken and Fish Sandwiches",
       "dietary": "",
-      "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_4314_McChicken_832x472:product-header-desktop?wid=830&hei=458&dpr=off"
+      "image_url": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_4314_McChicken_832x472:product-header-desktop?"
     }
     ```
 
@@ -964,12 +974,14 @@ Returns the details of a menuItem specified by its id.
       "id": 1,
       "restaurantId": 1,
       "name": "McChicken",
-      "description": "Savor the satisfying crunch of our juicy chicken patty, topped with shredded lettuce and just the right amount of creamy 
+      "description": "Savor the satisfying crunch of our juicy chicken patty, topped with shredded lettuce and just the right 
+        amount of creamy 
        mayonnaise, all served on a perfectly toasted bun.",
       "price": 3.50,
       "category": "Chicken and Fish Sandwiches",
       "dietary": "",
-      "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_4314_McChicken_832x472:product-header-desktop?wid=830&hei=458&dpr=off"
+      "imageUrl": "https://s7d1.scene7.com/is/image/mcdonalds/DC_201909_4314_McChicken_832x472:product-header-desktop? 
+       wid=830&hei=458&dpr=off"
     }
     ```
 
