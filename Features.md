@@ -19,7 +19,7 @@
 ## Search 
 * Users should be able to search for restaurants.
 * Users should be able to view the results of their search.
-* Users should be able to filter by certain criteria. (Price range, rating, etc)
+* Users should be able to filter by certain criteria. 
 
 ## Shopping Cart
 * Users should be able to view all products added to their cart.
