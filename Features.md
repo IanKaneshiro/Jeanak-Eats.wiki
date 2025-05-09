@@ -25,7 +25,7 @@
 * Users should be able to view all products added to their cart.
 * Users should be able to add products to their shopping cart.
 * Users should be able to remove products from their shopping cart.
-* Users should be able to preform a "transaction" to complete their purchase.
+* Users should be able to perform a "transaction" to complete their purchase.
 
 
 
